@@ -11,8 +11,12 @@ ___
 # Results
 <!-- -->
 ___
-<!-- === template == -->
-<!-- TITLE -->
-<!-- <a href='https://github.com/YujiSODE/arcLandscape/wiki/#'> -->
-<!-- 	<img src='https://user-images.githubusercontent.com/#' alt='TITLE'> -->
-<!-- </a> -->
+<!-- === templates == -->
+<!-- === Home === -->
+<!-- === -->
+<!-- -->
+  <!-- <a href='https://github.com/YujiSODE/arcLandscape/wiki/#'> -->
+  <!-- 	<img src='https://user-images.githubusercontent.com/#' alt='TITLE'> -->
+  <!-- </a> -->
+<!-- === Home === -->
+<!-- === -->
