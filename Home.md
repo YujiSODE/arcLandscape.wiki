@@ -10,7 +10,7 @@ Welcome to the arcLandscape wiki!
 ___
 # Results
 <!-- -->
-  <a href='https://github.com/YujiSODE/arcLandscape/wiki/#'>
+  <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_1647501132291'>
    	<img src='https://user-images.githubusercontent.com/19919184/158758431-4e981b2e-1dca-4dc8-8163-43ce7cd4beee.png' alt='arcLandscape_1647501132291'>
   </a>
 <!-- -->
