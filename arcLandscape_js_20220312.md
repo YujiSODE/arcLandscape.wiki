@@ -8,5 +8,9 @@
 ___
 Designed by Yuji Sode on [2022-03-12]
 ___
-## Description
->`arcLandscape/arcLandscape.js`
+<details>
+	<summary><b>Description</b></summary>
+		`arcLandscape/arcLandscape.js`
+	<pre>
+	</pre>
+</details>
