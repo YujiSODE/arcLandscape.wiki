@@ -4,14 +4,14 @@ Welcome to the arcLandscape wiki!
 <!-- -->
 <!-- arcLandscape_js_20220312 -->
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_js_20220312'>
-	<img src='https://user-images.githubusercontent.com/19919184/158015876-f3e479b9-e150-4b10-9ec6-4ef423c5eb4e.png' alt='arcLandscape_js_20220312_txt'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/158015876-f3e479b9-e150-4b10-9ec6-4ef423c5eb4e.png' alt='arcLandscape_js_20220312_txt'>
 </a>
 
 ___
 # Results
 <!-- -->
   <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_1647501132291'>
-   	<img src='https://user-images.githubusercontent.com/19919184/158758431-4e981b2e-1dca-4dc8-8163-43ce7cd4beee.png' alt='arcLandscape_1647501132291'>
+   	<img width=150 src='https://user-images.githubusercontent.com/19919184/158758431-4e981b2e-1dca-4dc8-8163-43ce7cd4beee.png' alt='arcLandscape_1647501132291'>
   </a>
 <!-- -->
   <!-- <a href='https://github.com/YujiSODE/arcLandscape/wiki/#'> -->
@@ -24,7 +24,7 @@ ___
 <!-- === -->
 <!-- -->
   <!-- <a href='https://github.com/YujiSODE/arcLandscape/wiki/#'> -->
-  <!-- 	<img src='image' alt='TITLE'> -->
+  <!-- 	<img width=150 src='image' alt='TITLE'> -->
   <!-- </a> -->
 <!-- === Results === -->
 <!-- === -->
