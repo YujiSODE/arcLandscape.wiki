@@ -10,7 +10,5 @@ Designed by Yuji Sode on [2022-03-12]
 ___
 <details>
 	<summary><b>Description</b></summary>
-		`arcLandscape/arcLandscape.js`
-	<pre>
-	</pre>
+		<pre>arcLandscape/arcLandscape.js</pre>
 </details>
