@@ -1,3 +1,5 @@
+![arcLandscape_TITLE_640x320](https://user-images.githubusercontent.com/19919184/159157058-089b1f75-a36b-4af7-b734-baf0caa6326a.png)
+
 Welcome to the arcLandscape wiki!
 <!-- ============ favicon ============ -->
 # Favicon
