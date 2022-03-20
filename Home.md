@@ -1,4 +1,6 @@
-![arcLandscape_TITLE_640x320](https://user-images.githubusercontent.com/19919184/159157058-089b1f75-a36b-4af7-b734-baf0caa6326a.png)
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_TITLE_640x320'>
+	<img width=300 src='https://user-images.githubusercontent.com/19919184/159157058-089b1f75-a36b-4af7-b734-baf0caa6326a.png' alt='arcLandscape_TITLE_640x320'>
+</a>
 
 Welcome to the arcLandscape wiki!
 <!-- ============ favicon ============ -->
