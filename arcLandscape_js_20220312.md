@@ -5,7 +5,7 @@
 ![arcLandscape_js_20220312_hexR](https://user-images.githubusercontent.com/19919184/158015905-daa749bd-f538-411b-844a-d26941f63d37.png)
 ## favicon
 ![arcLandscape_js_20220312_txt_16X16](https://user-images.githubusercontent.com/19919184/158015912-b4a1c545-30f7-41b1-9479-6a7c9665d6d9.png)
-___
+
 Designed by Yuji Sode on [2022-03-12]
 ___
 <details>
