@@ -4,11 +4,11 @@
 
 Welcome to the arcLandscape wiki!
 <!-- ============ favicon ============ -->
-# Favicon
+## Favicon
 <!-- -->
 <!-- arcLandscape_js_20220312 -->
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_js_20220312'>
-	<img width=150 src='https://user-images.githubusercontent.com/19919184/158015876-f3e479b9-e150-4b10-9ec6-4ef423c5eb4e.png' alt='arcLandscape_js_20220312_txt'>
+	<img width=100 src='https://user-images.githubusercontent.com/19919184/158015876-f3e479b9-e150-4b10-9ec6-4ef423c5eb4e.png' alt='arcLandscape_js_20220312_txt'>
 </a>
 
 ___
