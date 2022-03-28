@@ -10,8 +10,8 @@ ___
 
 int main() 
 {
-  printf("Hello, World!\n");
-  return 0;
+<code>  printf("Hello, World!\n");</code>
+<code>  return 0;</code>
 }
 \#============
 \#Reference cited
