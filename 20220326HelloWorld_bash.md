@@ -8,14 +8,14 @@ ___
         <pre>
 echo "Hello, World!"
 #============
-\#Reference cited
-\#it derived from '"Hello, World!" program' (26 March 2022, at 03:05 (UTC)) in Wikipedia on [2022-03-26] and at: 
-\#  
-\#https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
-\#  
-\#Text is available under the Creative Commons Attribution-ShareAlike License 3.0:
-\#
-\#https://creativecommons.org/licenses/by-sa/3.0/
-\#
+#Reference cited
+#it derived from '"Hello, World!" program' (26 March 2022, at 03:05 (UTC)) in Wikipedia on [2022-03-26] and at: 
+#  
+#https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
+#  
+#Text is available under the Creative Commons Attribution-ShareAlike License 3.0:
+#
+#https://creativecommons.org/licenses/by-sa/3.0/
+#
         </pre>
 </details>
