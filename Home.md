@@ -81,6 +81,10 @@ ___
 	<img width=150 src='https://user-images.githubusercontent.com/19919184/160346187-1c944f1f-0566-40c0-aa2b-808f3c9bdb79.png' alt='20220328HelloWorld_f_TYPEhex300x300'>
 </a>
 <!-- -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220328HelloWorld_go'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/160346549-4635d0ea-5005-4a3c-96dd-d0224ac5671a.png' alt='20220328HelloWorld_go_TYPEtxt300x300'>
+</a>
+<!-- -->
 
 ___
 <!-- ############################################# templates ############################################# -->
