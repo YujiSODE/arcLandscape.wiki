@@ -10,8 +10,8 @@ ___
 
 int main() 
 {
-  std::cout << "Hello, World!\n";
-  return 0;
+<code>  std::cout << "Hello, World!\n";</code>
+<code>  return 0;</code>
 }
 
 \#============
