@@ -10,10 +10,10 @@ using System;
 
 class Program
 {
-    void Main(string[] args)
-    {
-        Console.WriteLine("Hello, World!");
-    }
+<code>    void Main(string[] args)</code>
+<code>    {</code>
+<code>        Console.WriteLine("Hello, World!");</code>
+<code>    }</code>
 }
 \#============
 \#Reference cited
