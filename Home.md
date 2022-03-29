@@ -23,7 +23,7 @@ ___
 </a>
 <!-- ## Hello, World! -->
 <details>
-	<summary><h2>Hello, World!</h2></summary>
+	<summary><label><h2>Hello, World!</h2><br><code>"Hello, World!"</code> programs in various programming languages.</label></summary>
 <!--	"Hello, World!" programs in various programming languages. -->
 	<!-- [2022-03-26] -->
 	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_Ballerina'>
@@ -117,7 +117,6 @@ ___
 	</a>
 	<!-- -->
 </details>
-"Hello, World!" programs in various programming languages.
 
 ___
 <!-- ############################################# templates ############################################# -->
