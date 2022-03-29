@@ -1,4 +1,4 @@
-# 20220328HelloWorld_kt_TYPEhexReverse
+# 20220328HelloWorld_kt
 ![20220328HelloWorld_kt_TYPEhexReverse300x300](https://user-images.githubusercontent.com/19919184/160347972-b88ac426-7706-47f9-84e9-b77cde5ba0b2.png)
 
 Designed by Yuji Sode on [2022-03-28]
