@@ -21,23 +21,27 @@ ___
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_1647501523126'>
 	<img width=150 src='https://user-images.githubusercontent.com/19919184/158758886-bc4aafa7-f37a-49a9-a0f2-04fd22a9cc17.png' alt='arcLandscape_1647501523126'>
 </a>
+
 <!-- ## Hello, World! -->
+## Hello, World!
+<code>"Hello, World!"</code> programs in various programming languages.
+
+<!-- [2022-03-26] -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_Ballerina'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/160242342-6aa42457-5cb6-4538-bc12-5cbdeb7e7784.png' alt='20220326HelloWorld_Ballerina_TYPEhex300x300'>
+</a>
+<!-- -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_bash'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/160242530-bdff66f4-607b-44d2-88ab-ac70e51f0be1.png' alt='20220326HelloWorld_bash_TYPEtxtReverse300x300'>
+</a>
+<!-- -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_BASIC'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/160242815-b0fcada8-c306-477f-a2d8-32b2f99e05da.png' alt='20220326HelloWorld_BASIC_TYPEtxt300x300'>
+</a>
+<!-- -->
+<!-- details: "Hello, World!" -->
 <details>
-	<summary><label><h2>Hello, World!</h2><br><code>"Hello, World!"</code> programs in various programming languages.</label></summary>
-<!--	"Hello, World!" programs in various programming languages. -->
-	<!-- [2022-03-26] -->
-	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_Ballerina'>
-		<img width=150 src='https://user-images.githubusercontent.com/19919184/160242342-6aa42457-5cb6-4538-bc12-5cbdeb7e7784.png' alt='20220326HelloWorld_Ballerina_TYPEhex300x300'>
-	</a>
-	<!-- -->
-	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_bash'>
-		<img width=150 src='https://user-images.githubusercontent.com/19919184/160242530-bdff66f4-607b-44d2-88ab-ac70e51f0be1.png' alt='20220326HelloWorld_bash_TYPEtxtReverse300x300'>
-	</a>
-	<!-- -->
-	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_BASIC'>
-		<img width=150 src='https://user-images.githubusercontent.com/19919184/160242815-b0fcada8-c306-477f-a2d8-32b2f99e05da.png' alt='20220326HelloWorld_BASIC_TYPEtxt300x300'>
-	</a>
-	<!-- -->
+	<summary><label>click here to see more results</label></summary>
 	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_bat'>
 		<img width=150 src='https://user-images.githubusercontent.com/19919184/160242900-337999c0-0aa7-4aa7-84c8-c15683433a3f.png' alt='20220326HelloWorld_bat_TYPEtxtReverse300x300'>
 	</a>
