@@ -147,8 +147,8 @@ Generative art that is based on chemical equations or formulae.
 <details>
 	<summary><label>click here to see more results</label></summary>
 	<!-- [2022-04-04] -->
-	<a href='#'>
-		<img width=150 src='#' alt='#'>
+	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220404chemicalEqOrF_images_FeS2'>
+		<img width=150 src='https://user-images.githubusercontent.com/19919184/161488007-cd18bee6-7a4e-4ba9-a537-1022fd741dc0.png' alt='20220404chemicalEqOrF_images_FeS2_TYPEtxtReverse300x300'>
 	</a>
 	<!-- -->
 	<a href='#'>
