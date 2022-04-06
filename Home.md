@@ -155,8 +155,8 @@ Generative art that is based on chemical equations or formulae.
 		<img width=150 src='https://user-images.githubusercontent.com/19919184/161491757-47460379-5dfb-4bba-aa88-8306a9bcdf8f.png' alt='20220404chemicalEqOrF_images_Al2Si2O5-OH4_TYPEtxt300x300'>
 	</a>
 	<!-- -->
-	<a href='#'>
-		<img width=150 src='#' alt='#'>
+	<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220404chemicalEqOrF_images_Photosynthesis'>
+		<img width=150 src='https://user-images.githubusercontent.com/19919184/161499156-08c2cbc2-5cac-4269-aa0e-d07ea6e1bc56.png' alt='20220404chemicalEqOrF_images_Photosynthesis_TYPEtxtReverse300x300'>
 	</a>
 	<!-- -->
 </details>
