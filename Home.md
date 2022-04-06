@@ -132,9 +132,9 @@ Generative art that is based on chemical equations or formulae.
 </a>
 <!-- -->
 
-<!-- [2022-04-dd] -->
-<a href='#'>
-	<img width=150 src='#' alt='#'>
+<!-- [2022-04-01] -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220401chemicalEqOrF_images_HCl_NaOH'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/161222737-bde84e80-974e-4982-bd9d-a671a15430fa.png' alt='20220401chemicalEqOrF_images_HCl_NaOH_TYPEtxtReverse300x300'>
 </a>
 <!-- -->
 <a href='#'>
