@@ -122,6 +122,32 @@ ___
 	<!-- -->
 </details>
 
+<!-- ## Chemical equations or formulae -->
+## Chemical equations or formulae
+Generative art that is based on chemical equations or formulae.
+
+<!-- [2022-04-dd] -->
+<a href='#'>
+	<img width=150 src='#' alt='#'>
+</a>
+<!-- -->
+<a href='#'>
+	<img width=150 src='#' alt='#'>
+</a>
+<!-- -->
+<!-- details: Chemical equations or formulae -->
+<details>
+	<summary><label>click here to see more results</label></summary>
+	<a href='#'>
+		<img width=150 src='#' alt='#'>
+	</a>
+	<!-- -->
+	<a href='#'>
+		<img width=150 src='#' alt='#'>
+	</a>
+	<!-- -->
+</details>
+
 ___
 <!-- ############################################# templates ############################################# -->
 <!-- ############### Home ############### -->
