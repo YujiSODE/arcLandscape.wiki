@@ -126,6 +126,12 @@ ___
 ## Chemical equations or formulae
 Generative art that is based on chemical equations or formulae.
 
+<!-- [2022-03-29] -->
+<a href='https://github.com/YujiSODE/arcLandscape/wiki/20220329chemicalEqOrF_images_CH4_O2'>
+	<img width=150 src='https://user-images.githubusercontent.com/19919184/161205796-44cc66e0-3aa1-4dd3-b832-79fdfa3cd442.png' alt='20220329chemicalEqOrF_images_CH4_O2_TYPEtxtReverse300x300'>
+</a>
+<!-- -->
+
 <!-- [2022-04-dd] -->
 <a href='#'>
 	<img width=150 src='#' alt='#'>
