@@ -13,6 +13,7 @@ Welcome to the arcLandscape wiki!
 
 ___
 # Results
+Links to images:
 <!-- -->
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/arcLandscape_1647501132291'>
    	<img width=150 src='https://user-images.githubusercontent.com/19919184/158758431-4e981b2e-1dca-4dc8-8163-43ce7cd4beee.png' alt='arcLandscape_1647501132291'>
@@ -24,7 +25,8 @@ ___
 
 <!-- ## Hello, World! -->
 ## Hello, World!
-<code>"Hello, World!"</code> programs in various programming languages.
+<code>"Hello, World!"</code> programs in various programming languages.  
+Links to images:
 
 <!-- [2022-03-26] -->
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/20220326HelloWorld_Ballerina'>
