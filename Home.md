@@ -126,7 +126,8 @@ Links to images:
 
 <!-- ## Chemical equations or formulae -->
 ## Chemical equations or formulae
-Generative art that is based on chemical equations or formulae.
+Generative art that is based on chemical equations or formulae.  
+Links to images:
 
 <!-- [2022-03-29] -->
 <a href='https://github.com/YujiSODE/arcLandscape/wiki/20220329chemicalEqOrF_images_CH4_O2'>
